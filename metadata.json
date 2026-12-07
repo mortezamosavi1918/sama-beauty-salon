@@ -1,0 +1,6 @@
+{
+  "name": "سالن زیبایی سما | Sama Beauty Salon",
+  "description": "سالن زیبایی تخصصی سما در تهران، عبدل‌آباد — ارائه خدمات تخصصی میکاپ عروس، شینیون و رنگ مو، طراحی ناخن و مراقبت از پوست با رزرو آنلاین و ارتباط مستقیم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

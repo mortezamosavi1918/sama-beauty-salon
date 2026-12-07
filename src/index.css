@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --salon-ivory: #fbf9f5;
+    --salon-cream: #f4eee4;
+    --salon-stone: #ebe2d3;
+    --salon-noir: #12100e;
+    --salon-charcoal: #221e1a;
+    --salon-gold: #b8914f;
+    --salon-gold-light: #d7b982;
+    --salon-muted: #675e54;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--salon-ivory);
+    color: var(--salon-noir);
+    overflow-x: hidden;
+  }
+}
+
+.font-display-fa {
+  font-family: 'Amiri', 'Vazirmatn', serif;
+}
+
+.font-sans-fa {
+  font-family: 'Vazirmatn', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
